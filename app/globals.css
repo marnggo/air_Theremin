@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* "Reel" direction: graphite, bone, and tape-coloured accents. */
+@theme inline {
+  --color-ink: #121110;
+  --color-graphite: #1c1b1a;
+  --color-panel: #1a1918;
+  --color-line: #3b3936;
+  --color-bone: #ece8e1;
+  --color-ash: #8e8a84;
+  --color-rec: #e5432b;
+  --color-tape: #b08d57;
+  --font-sans: var(--font-instrument-sans);
+}
+
+body {
+  background: radial-gradient(ellipse at 50% 40%, #2c2a28, var(--color-ink) 75%);
+  color: var(--color-bone);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  color-scheme: dark;
+}
