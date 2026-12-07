@@ -1,8 +1,8 @@
 import { FilesetResolver, HandLandmarker, type HandLandmarkerResult } from "@mediapipe/tasks-vision";
 
 // Both self-hosted (see scripts/copy-mediapipe.mjs): no third-party request ever leaves the page.
-const WASM_PATH = "/mediapipe/wasm";
-const MODEL_URL = "/models/hand_landmarker.task";
+const WASM_PATH = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/mediapipe/wasm`;
+const MODEL_URL = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/models/hand_landmarker.task`;
 
 /** Streams the model so the UI can show byte progress. */
 async function fetchModel(onProgress: (p: number) => void): Promise<Uint8Array> {

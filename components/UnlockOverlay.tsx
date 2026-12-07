@@ -31,6 +31,27 @@ export default function UnlockOverlay({ show, starting, onStart }: { show: boole
               </p>
             </div>
           </div>
+          <footer className="absolute inset-x-0 bottom-5 flex flex-wrap items-center justify-center gap-x-5 px-5 text-[13px] text-ash sm:bottom-8">
+            <p>
+              Designed and built by <span className="font-medium text-bone">Marn</span>
+            </p>
+            <nav aria-label="Marn's links" className="flex gap-4">
+              {[
+                ["Website", "https://marn.works/"],
+                ["GitHub", "https://github.com/marnggo"],
+              ].map(([label, href]) => (
+                <a
+                  key={href}
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-sm py-1 text-bone underline decoration-tape underline-offset-4 transition-colors hover:text-tape focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bone"
+                >
+                  {label}
+                </a>
+              ))}
+            </nav>
+          </footer>
         </motion.div>
       )}
     </AnimatePresence>

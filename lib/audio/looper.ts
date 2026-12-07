@@ -38,7 +38,7 @@ export class Looper {
     const g = engine.g;
     if (this.node || !g) return;
     const ctx = Tone.getContext();
-    await ctx.addAudioWorkletModule("/worklets/capture.js");
+    await ctx.addAudioWorkletModule(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/worklets/capture.js`);
     this.node = ctx.createAudioWorkletNode("capture", {
       numberOfInputs: 1,
       numberOfOutputs: 1,
