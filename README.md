@@ -1,22 +1,14 @@
 # Air Theremin
 
-Music played with bare hands in the air. A webcam watches, a synth answers.
+Music played with bare hands in the air.
 
 ![Air Theremin stage](docs/screenshot.png)
 
-## The idea
+Your right hand rises and falls to control pitch, automatically snapping to a scale so every note lands in tune, while your left hand sweeps the tone. Pinching your thumb and finger triggers a drum hit, and glowing skeletons with fading trails follow every movement across ghosted note lanes.
 
-Right hand rises and falls to pick pitch, snapped to a scale so every note lands. Left hand sweeps tone. A pinch of thumb and finger fires a drum hit. Glowing skeletons and fading trails follow every move across ghosted note lanes.
+If you don't have a camera handy, mouse and touch controls let you play the exact same stage—just click or tap to trigger drums.
 
-No camera nearby? Mouse and touch play the same stage. Click or tap for drums.
-
-## Looper
-
-Eight bars to record, layer over, and save as a WAV file. A tape-reel transport keeps time, with scale and tempo one tap away.
-
-## Privacy
-
-Hand tracking runs inside the browser, through MediaPipe compiled to WebAssembly. Video never leaves the device. No accounts, no backend, no stored recordings.
+All hand tracking runs locally inside your browser using MediaPipe compiled to WebAssembly. Your camera feed never leaves your device, and there are no accounts, backends, or stored recordings to worry about.
 
 ## Built with
 
